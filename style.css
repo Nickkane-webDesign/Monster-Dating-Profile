@@ -1,0 +1,75 @@
+.Container {
+    width: 838px;
+    margin: auto;
+    position: relative;
+    top: 30px;
+    height: 955px;
+    left: -318px;
+}
+
+#mySketch {
+    position: absolute;
+    top: 0;
+    left: 0;
+    
+}
+
+#HeaderDIV {
+    position: absolute;
+    top: -67px;
+    left: 431px;
+    font-size: 35px;
+}
+
+#Parag1 {
+    position: absolute;
+    top: 408px;
+    left: 5px;
+    font-size: 28px;
+    
+}
+
+
+#Parag2 {
+    position: absolute;
+    top: -88px;
+    left: 993px;
+    font-size: 50px;
+}
+
+
+#Parag3 {
+    position: absolute;
+    top: 27px;
+    left: 992px;
+    font-size: 30px;
+}
+
+#Parag4 {
+    position: absolute;
+    top: -88px;
+    left: 1278px;
+    font-size: 50px;
+}
+
+#Parag5{
+    position: absolute;
+    top: 34px;
+    left: 1288px;
+     font-size: 30px;
+}
+
+#mytype{
+    position: absolute;
+    top: 629px;
+    left: 5px;
+    font-size: 28px;
+}
+
+#contact{
+    position: absolute;
+    top: 633px;
+    left: 1071px;
+    font-size: 29px;
+    color: #ff00ea
+}
